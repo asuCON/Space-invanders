@@ -1,0 +1,106 @@
+CMakeFiles/game.dir/src/main.cpp.obj: \
+ C:\Users\Sudip\ Bishwokarma\OneDrive\Desktop\Space\ invanders\src\main.cpp \
+ C:/Users/SUDIPB~1/OneDrive/Desktop/SPACEI~1/build/_deps/RAYLIB~2/src/raylib.h \
+ D:/mingw64/lib/gcc/x86_64-w64-mingw32/14.2.0/include/stdarg.h \
+ D:/mingw64/x86_64-w64-mingw32/include/stdarg.h \
+ D:/mingw64/x86_64-w64-mingw32/include/_mingw_stdarg.h \
+ D:/mingw64/x86_64-w64-mingw32/include/vadefs.h \
+ D:/mingw64/x86_64-w64-mingw32/include/_mingw.h \
+ D:/mingw64/x86_64-w64-mingw32/include/_mingw_mac.h \
+ D:/mingw64/x86_64-w64-mingw32/include/_mingw_secapi.h \
+ D:/mingw64/x86_64-w64-mingw32/include/sdks/_mingw_ddk.h \
+ C:\Users\Sudip\ Bishwokarma\OneDrive\Desktop\Space\ invanders\src\game.hpp \
+ C:\Users\Sudip\ Bishwokarma\OneDrive\Desktop\Space\ invanders\src\spaceship.hpp \
+ C:\Users\Sudip\ Bishwokarma\OneDrive\Desktop\Space\ invanders\src\laser.hpp \
+ D:/mingw64/include/c++/14.2.0/vector \
+ D:/mingw64/include/c++/14.2.0/bits/requires_hosted.h \
+ D:/mingw64/include/c++/14.2.0/x86_64-w64-mingw32/bits/c++config.h \
+ D:/mingw64/include/c++/14.2.0/x86_64-w64-mingw32/bits/os_defines.h \
+ D:/mingw64/include/c++/14.2.0/x86_64-w64-mingw32/bits/cpu_defines.h \
+ D:/mingw64/include/c++/14.2.0/bits/stl_algobase.h \
+ D:/mingw64/include/c++/14.2.0/bits/functexcept.h \
+ D:/mingw64/include/c++/14.2.0/bits/exception_defines.h \
+ D:/mingw64/include/c++/14.2.0/bits/cpp_type_traits.h \
+ D:/mingw64/include/c++/14.2.0/ext/type_traits.h \
+ D:/mingw64/include/c++/14.2.0/ext/numeric_traits.h \
+ D:/mingw64/include/c++/14.2.0/bits/stl_pair.h \
+ D:/mingw64/include/c++/14.2.0/type_traits \
+ D:/mingw64/include/c++/14.2.0/bits/version.h \
+ D:/mingw64/include/c++/14.2.0/bits/move.h \
+ D:/mingw64/include/c++/14.2.0/bits/utility.h \
+ D:/mingw64/include/c++/14.2.0/bits/stl_iterator_base_types.h \
+ D:/mingw64/include/c++/14.2.0/bits/stl_iterator_base_funcs.h \
+ D:/mingw64/include/c++/14.2.0/bits/concept_check.h \
+ D:/mingw64/include/c++/14.2.0/debug/assertions.h \
+ D:/mingw64/include/c++/14.2.0/bits/stl_iterator.h \
+ D:/mingw64/include/c++/14.2.0/bits/ptr_traits.h \
+ D:/mingw64/include/c++/14.2.0/debug/debug.h \
+ D:/mingw64/include/c++/14.2.0/bits/predefined_ops.h \
+ D:/mingw64/include/c++/14.2.0/bit D:/mingw64/include/c++/14.2.0/concepts \
+ D:/mingw64/include/c++/14.2.0/bits/allocator.h \
+ D:/mingw64/include/c++/14.2.0/x86_64-w64-mingw32/bits/c++allocator.h \
+ D:/mingw64/include/c++/14.2.0/bits/new_allocator.h \
+ D:/mingw64/include/c++/14.2.0/new \
+ D:/mingw64/include/c++/14.2.0/bits/exception.h \
+ D:/mingw64/include/c++/14.2.0/bits/memoryfwd.h \
+ D:/mingw64/include/c++/14.2.0/bits/stl_construct.h \
+ D:/mingw64/include/c++/14.2.0/bits/stl_uninitialized.h \
+ D:/mingw64/include/c++/14.2.0/ext/alloc_traits.h \
+ D:/mingw64/include/c++/14.2.0/bits/alloc_traits.h \
+ D:/mingw64/include/c++/14.2.0/bits/stl_vector.h \
+ D:/mingw64/include/c++/14.2.0/initializer_list \
+ D:/mingw64/include/c++/14.2.0/bits/stl_bvector.h \
+ D:/mingw64/include/c++/14.2.0/bits/functional_hash.h \
+ D:/mingw64/include/c++/14.2.0/bits/hash_bytes.h \
+ D:/mingw64/include/c++/14.2.0/bits/refwrap.h \
+ D:/mingw64/include/c++/14.2.0/bits/invoke.h \
+ D:/mingw64/include/c++/14.2.0/bits/stl_function.h \
+ D:/mingw64/include/c++/14.2.0/backward/binders.h \
+ D:/mingw64/include/c++/14.2.0/bits/range_access.h \
+ D:/mingw64/include/c++/14.2.0/bits/vector.tcc \
+ C:\Users\Sudip\ Bishwokarma\OneDrive\Desktop\Space\ invanders\src\obstacle.hpp \
+ C:\Users\Sudip\ Bishwokarma\OneDrive\Desktop\Space\ invanders\src\block.hpp \
+ C:\Users\Sudip\ Bishwokarma\OneDrive\Desktop\Space\ invanders\src\alien.hpp \
+ C:\Users\Sudip\ Bishwokarma\OneDrive\Desktop\Space\ invanders\src\mysteryship.hpp \
+ D:/mingw64/include/c++/14.2.0/string \
+ D:/mingw64/include/c++/14.2.0/bits/stringfwd.h \
+ D:/mingw64/include/c++/14.2.0/bits/char_traits.h \
+ D:/mingw64/include/c++/14.2.0/bits/postypes.h \
+ D:/mingw64/include/c++/14.2.0/cwchar \
+ D:/mingw64/x86_64-w64-mingw32/include/wchar.h \
+ D:/mingw64/x86_64-w64-mingw32/include/corecrt.h \
+ D:/mingw64/x86_64-w64-mingw32/include/corecrt_stdio_config.h \
+ D:/mingw64/x86_64-w64-mingw32/include/corecrt_wstdlib.h \
+ D:/mingw64/x86_64-w64-mingw32/include/_mingw_off_t.h \
+ D:/mingw64/x86_64-w64-mingw32/include/_mingw_stat64.h \
+ D:/mingw64/x86_64-w64-mingw32/include/swprintf.inl \
+ D:/mingw64/x86_64-w64-mingw32/include/sec_api/wchar_s.h \
+ D:/mingw64/include/c++/14.2.0/bits/localefwd.h \
+ D:/mingw64/include/c++/14.2.0/x86_64-w64-mingw32/bits/c++locale.h \
+ D:/mingw64/include/c++/14.2.0/clocale \
+ D:/mingw64/x86_64-w64-mingw32/include/locale.h \
+ D:/mingw64/x86_64-w64-mingw32/include/crtdefs.h \
+ D:/mingw64/x86_64-w64-mingw32/include/stdio.h \
+ D:/mingw64/x86_64-w64-mingw32/include/sec_api/stdio_s.h \
+ D:/mingw64/include/c++/14.2.0/iosfwd \
+ D:/mingw64/include/c++/14.2.0/cctype \
+ D:/mingw64/x86_64-w64-mingw32/include/ctype.h \
+ D:/mingw64/include/c++/14.2.0/bits/ostream_insert.h \
+ D:/mingw64/include/c++/14.2.0/bits/cxxabi_forced.h \
+ D:/mingw64/include/c++/14.2.0/bits/basic_string.h \
+ D:/mingw64/include/c++/14.2.0/ext/string_conversions.h \
+ D:/mingw64/include/c++/14.2.0/cstdlib \
+ D:/mingw64/x86_64-w64-mingw32/include/stdlib.h \
+ D:/mingw64/lib/gcc/x86_64-w64-mingw32/14.2.0/include/limits.h \
+ D:/mingw64/lib/gcc/x86_64-w64-mingw32/14.2.0/include/syslimits.h \
+ D:/mingw64/x86_64-w64-mingw32/include/limits.h \
+ D:/mingw64/x86_64-w64-mingw32/include/sec_api/stdlib_s.h \
+ D:/mingw64/include/c++/14.2.0/stdlib.h \
+ D:/mingw64/x86_64-w64-mingw32/include/malloc.h \
+ D:/mingw64/lib/gcc/x86_64-w64-mingw32/14.2.0/include/mm_malloc.h \
+ D:/mingw64/x86_64-w64-mingw32/include/errno.h \
+ D:/mingw64/include/c++/14.2.0/bits/std_abs.h \
+ D:/mingw64/include/c++/14.2.0/cstdio \
+ D:/mingw64/include/c++/14.2.0/cerrno \
+ D:/mingw64/include/c++/14.2.0/bits/charconv.h \
+ D:/mingw64/include/c++/14.2.0/bits/basic_string.tcc
